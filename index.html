@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mehmet Yılmaz</title>
+<meta name="claude:search" content="Portfolio of Mehmet Yılmaz, a Unity developer. Visitors look through a released Steam platformer, VR and simulation work, a machine learning experiment with a small interactive demo, code on GitHub and contact links. Pixel art scenes in white, crimson and orange. Also: personal site, game developer portfolio, showreel page.">
+<meta name="description" content="Unity developer: a released Steam platformer, VR and simulation work, and ML-Agents experiments.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#251015;--red:#7d1526;--deep:#3a0b15;--orange:#d9662b;--sun:#fbeeb0;--soft:#5d444a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans","Atkinson Hyperlegible",sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,52px)}
+h2{font-size:clamp(32px,4.6vw,46px)}
+h3{font:700 22px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif}
+p{margin:0;max-width:66ch}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.pix{image-rendering:pixelated}
+.band{padding-block:clamp(40px,6vw,84px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:auto;display:grid;gap:clamp(24px,3.5vw,44px)}
+.two{display:grid;gap:24px clamp(24px,5vw,72px)}
+.stack{display:grid;gap:14px;align-content:start}
+
+.hero{background:#fff}
+.sky{height:clamp(250px,50vh,520px);width:100%;object-fit:cover;object-position:60% 56%}
+.intro{padding-top:clamp(20px,3vw,36px)}
+nav,.links{display:flex;flex-wrap:wrap;gap:6px 22px}
+nav a,.links a{padding-block:10px;font-weight:700}
+.role{font-size:21px;line-height:1.4}
+.btn{background:var(--red);color:#fff;text-decoration:none;padding:12px 20px!important}
+.btn:hover{background:var(--deep)}
+
+.game{background:var(--red);color:#fff}
+.game .btn{background:var(--sun);color:var(--ink)}
+.game .btn:hover{background:#fff}
+.shots{display:grid;gap:12px}
+figure{margin:0}
+figcaption{font-size:15px;margin-top:8px}
+ul{margin:0;padding-left:1.1em;display:grid;gap:8px;max-width:66ch}
+
+.jobs{display:grid;gap:40px clamp(24px,4vw,56px)}
+.jobs svg{display:block;width:100%;height:auto;margin-bottom:14px}
+.jobs article{display:grid;gap:8px;align-content:start}
+.meta{color:var(--soft)}
+
+.ml{background:var(--sun)}
+.strip{position:relative;height:84px;background:#fff;border:3px solid var(--ink)}
+.strip i{position:absolute;top:0;bottom:0;background:var(--orange)}
+.strip svg{position:absolute;inset:0;width:100%;height:100%}
+.bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:14px}
+button{font:700 17px "Atkinson Hyperlegible",Verdana,sans-serif;background:var(--ink);color:#fff;border:0;min-height:46px;padding:10px 20px;cursor:pointer}
+button:hover{background:var(--red)}
+
+.repos{display:grid}
+.repos a{display:grid;gap:2px 32px;padding:18px 0;border-top:2px solid var(--ink);text-decoration:none}
+.repos a:last-child{border-bottom:2px solid var(--ink)}
+.repos b{font-size:22px;line-height:1.2}
+.repos a:hover b{color:var(--red);text-decoration:underline}
+
+.end{background:var(--deep);color:#fff;padding-bottom:48px}
+.end dl{margin:0;display:grid;gap:18px clamp(24px,5vw,72px)}
+.end dt{font-weight:700;color:#f3b27c}
+.end dd{margin:2px 0 0}
+.hell{height:clamp(170px,30vh,320px);width:100%;object-fit:cover;object-position:50% 55%}
+@media(min-width:680px){.jobs,.end dl{grid-template-columns:repeat(2,minmax(0,1fr))}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.repos a{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:baseline}}
+@media(min-width:900px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="sky pix" src="img/s2.jpg" width="1920" height="1080" alt="A horned pixel art character stands on a floating ledge among clouds and broken marble columns, a level from After The Afterlife">
+  <div class="band intro"><div class="in two">
+    <div class="stack">
+      <h1>Mehmet Yılmaz</h1>
+      <p class="role">Unity developer. I write gameplay, build VR and simulation projects, and train game agents.</p>
+    </div>
+    <div class="stack">
+      <p>I study Software Engineering at Karadeniz Technical University (4th year) and work as a Unity Developer Intern at Simofun. The scene above is from After The Afterlife, the platformer my team released on Steam.</p>
+      <nav aria-label="Sections"><a href="#afterlife">Steam game</a><a href="#simofun">Simofun</a><a href="#agents">Game agents</a><a href="#code">Code</a><a href="#contact">Contact</a></nav>
+    </div>
+  </div></div>
+</header>
+
+<main>
+<section class="band game" id="afterlife"><div class="in">
+  <div class="two">
+    <div class="stack">
+      <h2>After The Afterlife</h2>
+      <p>A 2D precision platformer with three chapters, each built on different mechanics. Released on Steam for Windows on 18 September 2025 by BugBit Studio.</p>
+      <div class="links"><a class="btn" href="https://store.steampowered.com/app/3688680/After_The_Afterlife/">View on Steam</a></div>
+    </div>
+    <div class="stack">
+      <h3>Project lead and game developer</h3>
+      <ul>
+        <li>Led the team and ran the project with Scrum.</li>
+        <li>Programmed the character movement and custom movement functions.</li>
+        <li>Built moving platforms, lethal obstacles and condition-based interactions.</li>
+        <li>Designed the AI behaviour of the boss characters.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="shots">
+    <figure><img class="pix" src="img/s3.jpg" width="1920" height="1080" loading="lazy" alt="Crimson brick level with an orange cavern, spikes and small platforms"><figcaption>Spikes and small platforms around an open cavern</figcaption></figure>
+    <figure><img class="pix" src="img/s4.jpg" width="1920" height="1080" loading="lazy" alt="Dark torch-lit level with rows of spikes and barred windows"><figcaption>A torch-lit level lined with spikes</figcaption></figure>
+    <figure><img class="pix" src="img/s5.jpg" width="1920" height="1080" loading="lazy" alt="Grey prison cell with movement controls and tally marks scratched on the wall"><figcaption>The controls are scratched into the cell wall</figcaption></figure>
+    <figure><img class="pix" src="img/s1.jpg" width="1920" height="1080" loading="lazy" alt="Dark dungeon with stepped stone walls and a single torch"><figcaption>Climbing through a dark dungeon</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band" id="simofun"><div class="in">
+  <div class="two">
+    <h2>Simulations and VR at Simofun</h2>
+    <p>Unity Developer Intern since July 2026, on a team that makes serious games and simulations. These are company projects, so I describe my part with drawings instead of screenshots.</p>
+  </div>
+  <div class="jobs">
+    <article>
+      <svg viewBox="0 0 560 300" role="img" aria-label="Drawing of a room with a scan grid on the floor, a flame and a fire extinguisher">
+        <path fill="#f6d9bd" d="M0 0h560v300H0z"/><path fill="#eab98f" d="M0 0h150v200L0 270z"/><path fill="#c9804f" d="M150 200h410v100H0v-30z"/>
+        <g stroke="#fff" stroke-width="3" opacity=".8"><path d="M118 215h442M75 235h485M30 257h530M215 200l-50 100M300 200l-15 100M385 200l20 100M470 200l55 100" fill="none"/></g>
+        <path fill="#7d1526" d="M340 238q-46-38-18-82 6 18 18 22-4-46 34-78 0 38 24 58 8-10 8-24 38 58-6 104z"/><path fill="#f08a2c" d="M352 238q-24-26 0-50 6 12 14 14 0-26 14-42 2 26 14 40 14 20-4 38z"/><path fill="#fbeeb0" d="M366 238q-10-14 8-34 14 18 6 34z"/>
+        <path fill="#b3202f" d="M196 160q0-18 18-18t18 18v84h-36z"/><path fill="#7d1526" d="M220 143q12 4 12 17v84h-12z"/><path fill="#251015" d="M208 128h12v14h-12zM200 120h34v9h-34z"/><path d="M204 134q-26 10-20 56" fill="none" stroke="#251015" stroke-width="7"/><path fill="#fff" d="M202 180h18v26h-18z"/>
+      </svg>
+      <h3>FireVR</h3>
+      <p>Fire-safety training for Meta Quest 3, and my first project there. In the mixed-reality mode the trainee scans a real room, places a fire and an extinguisher in it, puts the fire out and gets a score. I built the placement and that session flow, and moved the project from Unity 2022 to Unity 6.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 560 300" role="img" aria-label="Drawing of a webcam watching a square marker on a fire extinguisher">
+        <path fill="#bfe0ee" d="M0 0h560v300H0z"/><path fill="#8fc2d8" d="M0 240h560v60H0z"/>
+        <path fill="#fff" opacity=".55" d="M150 118l226-46v150z"/>
+        <path fill="#251015" d="M70 86h86v64H70zM100 150h26v70h-26zM74 220h78v20H74z"/><circle cx="138" cy="118" r="22" fill="#5d444a"/><circle cx="138" cy="118" r="11" fill="#bfe0ee"/>
+        <path fill="#b3202f" d="M362 92q0-34 42-34t42 34v148h-84z"/><path fill="#7d1526" d="M424 62q22 8 22 30v148h-22z"/><path fill="#251015" d="M394 34h20v26h-20zM378 22h64v12h-64z"/><path d="M386 44q-44 12-40 92" fill="none" stroke="#251015" stroke-width="10"/>
+        <path fill="#fff" d="M356 108h70v70h-70z"/><path fill="#251015" d="M362 114h58v58h-58z"/><path fill="#fff" d="M372 124h13v13h-13zM397 124h13v25h-13zM385 149h12v13h-12z"/>
+      </svg>
+      <h3>Extinguisher tracking</h3>
+      <p>A desktop version of the same training, using a real extinguisher. A webcam follows a printed marker to know where it points, and a sensor reports how far the trigger is pressed. I worked on the tracking, trigger input, fire difficulty, menus and result screen.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 560 300" role="img" aria-label="Drawing of a sailing boat with arrows for wind and heading">
+        <path fill="#fbeeb0" d="M0 0h560v300H0z"/><path fill="#2c7f9e" d="M0 210h560v90H0z"/><path fill="#1c5f7a" d="M0 250q70-18 140 0t140 0 140 0 140 0v50H0z"/>
+        <path fill="#fff" d="M282 34v158h-110q74-60 110-158z"/><path fill="#e6d6cf" d="M282 34v158h-30q24-70 30-158z"/><path fill="#d9662b" d="M296 62q74 60 78 130h-78z"/>
+        <path fill="#251015" d="M284 26h10v176h-10z"/><path fill="#7d1526" d="M150 200h266q-18 48-60 48H208q-42 0-58-48z"/><path fill="#3a0b15" d="M160 224h246q-18 24-50 24H208q-32 0-48-24z"/>
+        <g fill="none" stroke="#251015" stroke-width="7"><path d="M40 70h80M40 110h56M430 224h84"/><path d="M104 54l18 16-18 16M80 94l18 16-18 16M498 208l18 16-18 16"/></g>
+        <g font-family="Atkinson Hyperlegible,Verdana,sans-serif" font-size="22" font-weight="700"><text x="40" y="44" fill="#251015">Wind</text><text x="428" y="196" fill="#251015">Heading</text></g>
+      </svg>
+      <h3>Sailing race for kiosks</h3>
+      <p>One of the educational touch-kiosk games I worked on. The player only controls the sail: its angle to the wind sets the boat's heading, and speed comes from apparent wind, lift and drag.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 560 300" role="img" aria-label="Drawing of a diver underwater with three fish">
+        <path fill="#2c7f9e" d="M0 0h560v300H0z"/><path fill="#5fb0c9" d="M0 0h560v70q-70 22-140 0t-140 0-140 0T0 70z"/><path fill="#174c63" d="M0 250q120-50 250-10t310-20v80H0z"/>
+        <path fill="#fff" opacity=".18" d="M170 0h70l-90 300H20zM330 0h50l30 300h-90z"/>
+        <g><path fill="#251015" d="M150 146h96q26 0 26 22t-26 22h-96l-66 30-12-14 52-32-52-28 12-14z"/><circle cx="286" cy="150" r="26" fill="#f0c7a4"/><path fill="#251015" d="M262 146q0-26 26-26 18 0 24 14z"/><path fill="#fbeeb0" d="M288 142h28v18h-28z"/><path fill="#d9662b" d="M160 126h72v20h-72z"/><path d="M240 180l58 26" stroke="#251015" stroke-width="15"/></g>
+        <g fill="none" stroke="#fff" stroke-width="4"><circle cx="322" cy="104" r="9"/><circle cx="338" cy="78" r="6"/></g>
+        <g id="f"><path fill="#f08a2c" d="M400 150q36-34 78 0l24-20v40l-24-20q-42 34-78 0z"/><path fill="#fff" d="M432 133h10v34h-10z"/><circle cx="416" cy="147" r="4" fill="#251015"/></g><use href="#f" transform="translate(130 130) scale(.7)"/><use href="#f" transform="translate(190 -30) scale(.6)"/>
+      </svg>
+      <h3>VR ocean exploration</h3>
+      <p>A guided dive for Meta Quest: put on the gear, enter the water, then find and identify seven species. I worked on the dive steps, menus, restart flow, scoring and the end-of-game report.</p>
+    </article>
+  </div>
+  <p>I have also worked there on a WebGL digital twin, a mobile medical-education game and hyper-casual mobile games, including render pipeline upgrades and reusable Unity packages.</p>
+</div></section>
+
+<section class="band ml" id="agents"><div class="in">
+  <div class="two">
+    <div class="stack">
+      <h2>Teaching an agent to play from 768 frames</h2>
+      <p>I trained a Unity ML-Agents agent to copy a player's behaviour from a very small recording, without action labels. The reward measures how close the agent's behaviour is to the player's.</p>
+    </div>
+    <div class="stack">
+      <p>Every training episode starts at a random point in the recording and runs through the next 150 frames in order. The agent sees many different starting situations, which helps against overfitting.</p>
+      <p>To inspect the data I also made a Unity tool that replays recorded player movement from JSON, frame by frame.</p>
+    </div>
+  </div>
+  <div>
+    <div class="strip" role="img" aria-label="The 768-frame recording with the current 150-frame episode highlighted"><i id="win" style="left:27.3%;width:19.53%"></i><svg id="ticks" preserveAspectRatio="none" viewBox="0 0 768 84" aria-hidden="true"></svg></div>
+    <div class="bar"><button id="next" type="button">Start a new episode</button><span id="out" aria-live="polite">Episode uses frames 211 to 360 of 768</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="code"><div class="in">
+  <div class="two">
+    <div class="stack"><h2>Earlier work and code</h2></div>
+    <div class="stack">
+      <h3>Udo Games, summer 2025</h3>
+      <p>As a Software Engineering Intern I built projectiles, destructible objects, real-time slicing with EzySlice, an infinite bridge system and New Input System controls. I used object pooling for performance and wrote custom Unity Editor tools.</p>
+    </div>
+  </div>
+  <div class="repos">
+    <a href="https://github.com/Mehmet-yilmaz0/Hockey-Run"><b>Hockey Run</b><span>Endless runner for Android, built in Unity with track pieces chained together as you play. My first hyper-casual game.</span></a>
+    <a href="https://github.com/Mehmet-yilmaz0/DeTable"><b>DeTable</b><span>Battle game in Unity where the items you pack into your backpack give you buffs and active effects.</span></a>
+    <a href="https://github.com/Mehmet-yilmaz0/possibility-game"><b>Possibility Game</b><span>Probability and statistics concepts turned into interactive simulations in Unity.</span></a>
+    <a href="https://github.com/Mehmet-yilmaz0/CPLamP"><b>CPLamP</b><span>A modular deep learning framework in C++, inspired by PyTorch.</span></a>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact">
+  <img class="hell pix" src="img/s3.jpg" width="1920" height="1080" loading="lazy" alt="">
+  <div class="band end"><div class="in">
+    <div class="two">
+      <div class="stack"><h2>Get in touch</h2><p>I am looking for Unity developer roles at intern or junior level.</p></div>
+      <div class="stack"><p><a href="mailto:Mhmt_ylmz_@outlook.com">Mhmt_ylmz_@outlook.com</a></p>
+      <div class="links"><a href="https://www.linkedin.com/in/mehmet-y%C4%B1lmaz-974800286/">LinkedIn</a><a href="https://github.com/Mehmet-yilmaz0">GitHub</a></div></div>
+    </div>
+    <dl>
+      <div><dt>Engine and languages</dt><dd>Unity (2022 LTS and Unity 6), C#, C++, Python</dd></div>
+      <div><dt>Platforms</dt><dd>Meta Quest, Android, WebGL, Windows</dd></div>
+      <div><dt>Also use</dt><dd>URP, XR Interaction Toolkit, ML-Agents, Editor tooling, Blender, Git, Scrum</dd></div>
+      <div><dt>Community</dt><dd>Founded the university Game Development Club and led it until July 2026, teaching Unity, algorithms and AI</dd></div>
+    </dl>
+  </div></div>
+</footer>
+
+<script>
+{
+  const $=i=>document.getElementById(i),N=768,L=150;
+  let d='';
+  for(let x=8;x<N;x+=8)d+=`M${x} 84v-${x%80?16:34}`;
+  $('ticks').innerHTML=`<path d="${d}" stroke="#251015" stroke-width="1.5" vector-effect="non-scaling-stroke"/>`;
+  $('next').addEventListener('click',()=>{
+    const s=Math.floor(Math.random()*(N-L+1));
+    $('win').style.left=s/N*100+'%';
+    $('out').textContent=`Episode uses frames ${s+1} to ${s+L} of ${N}`;
+  });
+}
+</script>
+</body>
+</html>
