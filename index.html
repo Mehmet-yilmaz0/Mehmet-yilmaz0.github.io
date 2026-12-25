@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Mehmet Yılmaz</title>
-<meta name="claude:search" content="Portfolio of Mehmet Yılmaz, a Unity developer. Visitors look through a released Steam platformer, VR and simulation work, a machine learning experiment with a small interactive demo, code on GitHub and contact links. Pixel art scenes in white, crimson and orange. Also: personal site, game developer portfolio, showreel page.">
+<meta name="claude:search" content="Portfolio of Mehmet Yılmaz, a Unity developer. Visitors look through a released Steam platformer, VR and simulation work, a machine learning experiment with a small interactive demo, gameplay videos, code on GitHub and contact links. Pixel art scenes in white, crimson and orange. Also: personal site, game developer portfolio, showreel page.">
 <meta name="description" content="Unity developer: a released Steam platformer, VR and simulation work, and ML-Agents experiments.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,6 +58,10 @@ ul{margin:0;padding-left:1.1em;display:grid;gap:8px;max-width:66ch}
 button{font:700 17px "Atkinson Hyperlegible",Verdana,sans-serif;background:var(--ink);color:#fff;border:0;min-height:46px;padding:10px 20px;cursor:pointer}
 button:hover{background:var(--red)}
 
+.fit{width:100%;aspect-ratio:16/10;object-fit:cover}
+.games{display:grid;gap:36px clamp(20px,3vw,40px)}
+.games article{display:grid;gap:8px;align-content:start}
+.games .fit{margin-bottom:6px}
 .repos{display:grid}
 .repos a{display:grid;gap:2px 32px;padding:18px 0;border-top:2px solid var(--ink);text-decoration:none}
 .repos a:last-child{border-bottom:2px solid var(--ink)}
@@ -70,7 +74,7 @@ button:hover{background:var(--red)}
 .end dd{margin:2px 0 0}
 .hell{height:clamp(170px,30vh,320px);width:100%;object-fit:cover;object-position:50% 55%}
 @media(min-width:680px){.jobs,.end dl{grid-template-columns:repeat(2,minmax(0,1fr))}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.repos a{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:baseline}}
-@media(min-width:900px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){.games{grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -95,12 +99,12 @@ button:hover{background:var(--red)}
     <div class="stack">
       <h2>After The Afterlife</h2>
       <p>A 2D precision platformer with three chapters, each built on different mechanics. Released on Steam for Windows on 18 September 2025 by BugBit Studio.</p>
-      <div class="links"><a class="btn" href="https://store.steampowered.com/app/3688680/After_The_Afterlife/">View on Steam</a></div>
+      <div class="links"><a class="btn" href="https://store.steampowered.com/app/3688680/After_The_Afterlife/">View on Steam</a><a href="https://youtu.be/I9EW4mJU6eo">Watch gameplay</a></div>
     </div>
     <div class="stack">
-      <h3>Project lead and game developer</h3>
+      <h3>Project lead, game designer and developer</h3>
       <ul>
-        <li>Led the team and ran the project with Scrum.</li>
+        <li>Led the team, ran the project with Scrum and worked on the game design.</li>
         <li>Programmed the character movement and custom movement functions.</li>
         <li>Built moving platforms, lethal obstacles and condition-based interactions.</li>
         <li>Designed the AI behaviour of the boss characters.</li>
@@ -179,6 +183,10 @@ button:hover{background:var(--red)}
       <p>To inspect the data I also made a Unity tool that replays recorded player movement from JSON, frame by frame.</p>
     </div>
   </div>
+  <div class="shots">
+    <figure><img class="fit" src="img/paths.png" width="632" height="593" loading="lazy" alt="Red and blue lines tracing movement across a walled playing area"><figcaption>The replay tool draws recorded movement as paths</figcaption></figure>
+    <figure><img class="fit" src="img/arena.png" width="1344" height="609" loading="lazy" alt="Several identical playing areas side by side in Unity, separated by red walls"><figcaption>Training areas side by side in the Unity scene</figcaption></figure>
+  </div>
   <div>
     <div class="strip" role="img" aria-label="The 768-frame recording with the current 150-frame episode highlighted"><i id="win" style="left:27.3%;width:19.53%"></i><svg id="ticks" preserveAspectRatio="none" viewBox="0 0 768 84" aria-hidden="true"></svg></div>
     <div class="bar"><button id="next" type="button">Start a new episode</button><span id="out" aria-live="polite">Episode uses frames 211 to 360 of 768</span></div>
@@ -193,10 +201,28 @@ button:hover{background:var(--red)}
       <p>As a Software Engineering Intern I built projectiles, destructible objects, real-time slicing with EzySlice, an infinite bridge system and New Input System controls. I used object pooling for performance and wrote custom Unity Editor tools.</p>
     </div>
   </div>
+  <div class="games">
+    <article>
+      <img class="fit" src="img/hockey.png" width="457" height="286" loading="lazy" alt="A grey puck on bright blue ice">
+      <h3>Hockey Run</h3>
+      <p>My first 3D endless runner, for Android. I built it in one day to practise rapid prototyping, with track pieces chained together as you play.</p>
+      <div class="links"><a href="https://youtu.be/FYHlWd2Fris">Watch gameplay</a><a href="https://github.com/Mehmet-yilmaz0/Hockey-Run">GitHub</a></div>
+    </article>
+    <article>
+      <img class="fit" src="img/probability.png" width="581" height="413" loading="lazy" alt="Top-down map of green-walled rooms connected by corridors, each room running one operation">
+      <h3>Probability Game</h3>
+      <p>Probability and statistics operations laid out as rooms on a map. I designed the event system and wrote the whole input and output system myself.</p>
+      <div class="links"><a href="https://youtu.be/-MyzoiTa9Lc">Watch gameplay</a><a href="https://github.com/Mehmet-yilmaz0/possibility-game">GitHub</a></div>
+    </article>
+    <article>
+      <img class="fit" src="img/pong.png" width="784" height="416" loading="lazy" style="object-fit:contain;background:#222" alt="Pong match with two white paddles, a ball and the score 0 to 1">
+      <h3>Pong</h3>
+      <p>One of my first games: local two-player, first to three wins.</p>
+      <div class="links"><a href="https://youtu.be/N1j4WGBANsE">Watch gameplay</a><a href="https://github.com/Mehmet-yilmaz0/Pong">GitHub</a></div>
+    </article>
+  </div>
   <div class="repos">
-    <a href="https://github.com/Mehmet-yilmaz0/Hockey-Run"><b>Hockey Run</b><span>Endless runner for Android, built in Unity with track pieces chained together as you play. My first hyper-casual game.</span></a>
     <a href="https://github.com/Mehmet-yilmaz0/DeTable"><b>DeTable</b><span>Battle game in Unity where the items you pack into your backpack give you buffs and active effects.</span></a>
-    <a href="https://github.com/Mehmet-yilmaz0/possibility-game"><b>Possibility Game</b><span>Probability and statistics concepts turned into interactive simulations in Unity.</span></a>
     <a href="https://github.com/Mehmet-yilmaz0/CPLamP"><b>CPLamP</b><span>A modular deep learning framework in C++, inspired by PyTorch.</span></a>
   </div>
 </div></section>
@@ -206,7 +232,7 @@ button:hover{background:var(--red)}
   <img class="hell pix" src="img/s3.jpg" width="1920" height="1080" loading="lazy" alt="">
   <div class="band end"><div class="in">
     <div class="two">
-      <div class="stack"><h2>Get in touch</h2><p>I am looking for Unity developer roles at intern or junior level.</p></div>
+      <div class="stack"><h2>Get in touch</h2></div>
       <div class="stack"><p><a href="mailto:Mhmt_ylmz_@outlook.com">Mhmt_ylmz_@outlook.com</a></p>
       <div class="links"><a href="https://www.linkedin.com/in/mehmet-y%C4%B1lmaz-974800286/">LinkedIn</a><a href="https://github.com/Mehmet-yilmaz0">GitHub</a></div></div>
     </div>
